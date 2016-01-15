@@ -1,3 +1,5 @@
 Welcome to the microWorld wiki!
-1. Мир
-2. Существа
+
+# Мир
+
+# Существа
